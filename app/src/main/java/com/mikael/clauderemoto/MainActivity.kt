@@ -17,10 +17,10 @@ import android.widget.Toast
 import androidx.wear.remote.interactions.RemoteActivityHelper
 import java.util.concurrent.Executors
 
-// Abre el chat del proyecto FIVEERR de claude.ai en el reloj (WebView con tu sesión).
+// Abre claude.ai en el reloj (WebView con tu sesión).
 // Si el reloj no tiene WebView, ofrece abrirlo en el celular emparejado.
 class MainActivity : Activity() {
-    private val PROJECT = "https://claude.ai/code/project/chan_01X4p4MwB6eQy2eiLzc2S3nR"
+    private val PROJECT = "https://claude.ai/"
     private var web: WebView? = null
 
     override fun onCreate(b: Bundle?) {
